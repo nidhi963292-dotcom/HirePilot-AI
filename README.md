@@ -258,8 +258,4 @@ erDiagram
 - **Resource Ownership Authorization**: Users can only read, modify, and delete their own profiles and bookmarks.
 - **Input Validation**: Strict Pydantic models validate all JSON bodies, queries, and tool arguments before execution.
 
----
 
-## 📄 License
-
-MIT License. Designed and engineered for AI Product Engineering and technical interviews.
